@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+   <style>
+       .row.content{height: 2000px;}
+       .sidenav{
+        background-color: #f1f1f1;
+        height: 100%;
+       }footer{
+        background-color: #555;
+        color: white;
+        padding: 15px;
+       }
+       @media screen and (max-width:767px){
+        .sidenav{
+            height: auto;
+            padding: 15px;
+        }.row.content{
+            height: auto;
+        }
+       }
+
+
+   </style>
+</head>
+<body>
+ <div class="container-fluid" >
+                <div class="row content">
+                    <div class="col-sm-3 sidenav">
+                        <h3>Ezra's Website</h3>
+                        <ul class="nav nav-bills nav-stacked">
+                            <li class="active"><a href="#section1">Home</a></li>
+                            <li><a href="#section2">Friends</a></li>
+                            <li><a href="cynthia.html">Family</a></li>
+                            <li><a href="#section4">Photos</a></li>
+                        </ul><br>
+                        <div class="input-group">
+                        <input type="text" class="form-control" placeholder="Search website..">
+                        <span class="input-group-btn">
+                            <button class="btn btn-default" type="button"><span class="glyphicon glyphicon-search"></span></button>
+                        </span>
+                    </div>
+                    </div>
+                    <div class="col-sm-9">
+                        <h4><small>Recent Posts</small></h4>
+                        <hr>
+                        <h2>I love Coding</h2>
+                        <h5><span class="glyphicon glyphicon-time"> Post by Peter James, May 10, 2025.</span></h5>
+                        <span class="label label-danger">PHP</span>
+                        <span class="label label-primary">Typescript</span>
+                        <p>PHP is prone to common web threats if not coded securely.The language has many legacy
+                            functions and inconsistent naming conventions.Interpreted nature can make PHP slower
+                            than compiled languages.Without good architecture PHP apps can become hard to maintain
+                            Weak typing and flexible syntax can lead to poor coding.Comparing PHP with python and 
+                            node.js ..node.js is Fast, non-blocking I/O model makes it greater for real-time apps.
+                            python is slower than node.js;not ideal for high-concurrency web apps.PHP generally slower 
+                            than both
+                            <h4>Ease of Use</h4>
+                            <ol> 
+
+                                <li>
+
+                                Python ..clean,readable syntax .Excellent for beginners and rapid development
+
+                                </li> 
+                                <li>PHP, simple to start ,especially for web-specific tasks, but messier for large apps</li>
+                                <li>Node.js Requires Understanding of javascript and async programming; slightly steeper learning
+                                    curve
+    
+                                </li>
+
+                            </ol>
+
+                               Typescript...is a superset of javascript that adds static typing to the language
+                               <h4>Brief Overview</h4>
+                               <ul>
+                                <li>Typed javascript:You can define variable types (e.g string,number,boolean), which helps
+                                    catch errors at compile time.
+                                </li>
+                                <li>Compiles to javascript:Browsers don't run Typescript directly- it's compiled into regular javascript
+                                    by first writing the command <small>tsc.example.ts</small>followed by node.example.js to execute the code
+                                </li>
+                                <li>Better Tooling:Provides features like autocompletion, typing checking, and improved IDE support</li>
+                                <li>Supports MOdern JS:works well with all ES6+ features and adds extras like interfaces,enums and generics</li>
+                                <li>Used in large Projects: Makes big codebases easier to manage especially in frameworks like angular or react.</li>
+                               </ul>
+                           
+    
+
+                        </p>
+                        <br><br>
+                        <h4><small>Recent Posts</small></h4>
+                        <hr>
+                        <h2>Coding Is What I Do</h2>
+                        <h5><span class="glyphicon glyphicon-time"> Post by Dan Mwangi Maina, May 12, 2025.</span></h5>
+                        <h5><span class="label label-success">Angular JS </span></h5><br>
+                        <p>I'm a Frontend Developer with experience in javascript and now expanding into modern frameworks.
+                            I recently completed two separate projects 
+                            <ul>
+                                <li>A <strong>Dashboard app</strong> using <small>Angular</small></li>
+                                <li>A <strong>Content-driven</strong> website <small> using Next.js</small></li>
+                            </ul>
+                            <h4>experience with Angular</h4>
+                            <h5>Advantages</h5>
+                            <ol>
+                                <li>Strong structure:Angular's opinionated architecture and UCL helped
+                                    maintain organized,scalable code.
+                                </li>
+                                <li>Two-way data Binding:Made it easy to sync UI with data</li>
+                                <li>Rich tooling:Angular Material and built-in dependency injection simplified UI
+                                     and state management
+                                </li>
+                            </ol>
+                            <h5>Challenges</h5>
+                            <ul>
+                                <li>Steep learning curve:Understanding RXJS,modules and decorators took time</li>
+                                <li>Verbose syntax:more boilerplate compared to other frameworks</li>
+                                <li>Build performance:slower in large-scale apps without optimization</li>
+                            </ul>
+                            <h4>experience with Next.js</h4>
+                            <h5>Advantages</h5>
+                            <ul>
+                                <li>Server-side rendering(SSR):improved performance and SEO out-of-the-box</li>
+                                <li>File-based routing:Easier and faster to set up pages and routes</li>
+                                <li>Integration with APIs:Worked smoothly with headless CMS and Rest/GraphQL</li>
+                            </ul>
+                            <h5>Challenges</h5>
+                            <ul>
+                                <li>Dynamic routes And SSR caching:managing data fetching(e,g getStaticProps,getServerSideProps)
+                                    required some planning.
+                                </li>
+                                <li>Limited built-in state management:Had to integrate external tools like Redux or Zustand for complex state</li>
+                                <li>Full-stack complexity:Handling both Frontend and backend logic in the same project required clearer separation</li>
+                            </ul>
+            
+                        </p>
+                        <hr>
+                        <h4>Leave a Comment:</h4>
+                        <form role="form">
+                            <div class="form-group">
+                                <textarea class="form-control" rows="4" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-success">Submit</button>
+                        </form>
+                        <br><br>
+                        <p><span class="badge">2</span>Comments:</p><br>
+                        <div class="row">
+                            <div class="col-sm-2 text-center" >
+                                <img src="images (9).jpeg" class="img-circle" height="65" width="65" alt="Anastasia">
+                            </div>
+                            <div class="col-sm-10">
+                                <h4>Anastasia Montgomery <small> May 10, 2025 , 10:30 PM</small></h4>
+                                <p>You guys  are failures🤣..but Keep up the <Strong>'GREAT'</Strong> work! I am cheering 
+                                for you!!</p><br>
+                            </div>
+                                <div class="col-sm-2 text-center">
+                                    <img src="images.jpeg" class="img-circle" height="65" width="65" alt="Thaddeus">
+
+
+                                </div>
+                                <div class="col-sm-10">
+                                    <h4>Thaddeus Nelson<small> May 13, 2025. 7:25 Am</small></h4>
+                                    <p>Hi, I'm so happy for you menh! Finally... I am looking forward to read about your
+                                        trendy life.
+                                    </p><br>
+
+                                <p><span class="badge">1</span>Comment:</p><br>
+
+                                <div class="row">
+                                    <div class="col-sm-2 text-center">
+                                        <img src="gettyimages-2137686232-612x612.jpg" class="img-circle" height="65" width="65">
+                                    </div>
+                                    <div class="col-sm-10">
+
+                                        <h4>Ezra Ogechi <small>May 15, 2025, 9:28PM</small> </h4>
+
+                                            <p>I'm also happy for you all guys!, but Anastasia stop discouraging others ..just encourage them to work 
+                                                hard ...coding is not easy but it's a matter of practising.
+                                            </p>
+                                        </div>
+                                      
+                                    </div>
+                                </div>
+
+                                </div>
+                                
+
+                               
+
+                        </div>
+
+                    </div>
+                </div>
+
+ </div>
+ <footer class="container-fluid">
+   <p>Follow me 
+    through the websites :
+    <img src="instagram_white_28dp.png" class="img-circle" height="30" width="30">
+    <img src="linkedin_white_28dp.png" class="img-circle" height="30" width="30">
+    <img src="twitter_white_28dp.png" class="img-circle" height="30" width="30">
+
+   </p>
+ </footer>
+
+
+
+
+    
+</body>
+</html>

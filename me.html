@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="me.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+      <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js">
+
+
+
+
+
+
+
+
+
+  </script>
+  <style>
+       .bg-1{
+        background-color: #1abc9c;
+        color: #ffffff;
+        font-size: medium;
+
+       }.slide{
+        width: 350px;
+        height: 350px;
+       }
+       .bg-2{
+        background-color: rgb(19, 19, 19);
+        color: white;
+       }
+       .bg-3{
+        background-color:  rgb(19, 19, 19);
+        color: white;
+       }.container-fluid{
+        padding-top: 70px;
+        padding-bottom: 70px;
+       }.navbar{
+        padding-top: 15px;
+        padding-bottom: 15px;
+        border: 0;
+        border-radius: 0;
+        margin-bottom: 0;
+        font-size: 12px;
+        letter-spacing: 5px;
+        background-color: rgb(184, 141, 62);
+       }
+       .navbar-nav{
+        color: white;
+       }
+       
+       .navbar-nav li a:hover{
+        color: #1abc9c !important;
+       }body{
+        font: 20px "Montserrat",sans-serif;
+        line-height: 1.8;
+        color: #f5f6f7;
+       }
+       p{
+        font-size: 16px;
+       }
+       footer{
+        background-color: gray;
+       }
+   
+  </style>
+
+
+</head>
+<body>
+<nav class="navbar navbar-default">
+    <div class="container">
+        <div class="navbar-header">
+            <button class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+            <a class="navbar-brand" href="web.html" >Me</a>
+        </div>
+        <div class="collapse navbar-collapse" id="myNavbar">
+            <ul class="nav navbar-nav navbar-right">
+                <li><a href="blog.html">WHO</a></li>
+                <li><a href="#">WHat</a></li>
+                <li><a href="projects.html">WHERE</a></li>
+            </ul>
+        </div>
+    </div>
+
+</nav>
+
+
+<div class="container-fluid bg-1 text-center">
+    <h3>Hello ! It's Me Ezra</h3>
+    <div class="slider">
+        <div class="slides">
+            <div class="rotating-border-wrapper">
+                <div class="rotating-border"></div>
+          <img src="Screenshot 2025-04-09 044113.png" class="img-responsive img-circle slide " alt="me"  >
+          <img src="images.jpeg" class="img-responsive img-circle slide " alt="me"  >
+          <img  src="pexels-sulimansallehi-1704488.jpg" class="img-responsive img-circle slide " alt="me"  >
+        </div>
+        </div>
+      
+              <button type="button" onclick="prevSlide()" class="prev">&#10094;</button>
+              <button type="button" onclick="nextSlide()" class="next">&#10095;</button>
+ </div>
+    <p>A Frontend Developer|UI Specialist</p>
+</div>
+<div class="container-fluid bg-2 text-center">
+    
+    <h3>What I Do</h3>
+    <p>Building modern user-focused web interfaces with clean code and creative flair
+    I'm a Passionate frontend developer with experience in JavaScript,React,Bootstrap and
+        Typescript.I focus on building responsive ,elegant user interfaces that deliver a seamless
+        experience.My journey started with C language fundamentals ,and now i specialize in crafting production-ready UIs
+        in crafting production-ready UIs with modern tools
+    </p>
+    <a href="#" class="btn btn-info btn-lg"><span class="glyphicon glyphicon-search"></span> Search</a>
+</div>
+<div class="container-fluid bg-3 text-center">
+    <h3>Skills</h3>
+    <div class="row">
+        <div class="col-sm-4">
+  
+        <p>Language & Frameworks: JavaScript,Typescript,C Language</p>
+        <p>Libraries & Tools:React,Bootstrap,HTML,CCS</p>
+        <P>UI/UX Focus:Responsive Design, Accessibility,Cross-Browser   Compatibility</P>
+        <p>Dev Practices:Clean code,Version Control(Git), Modular Components</p>
+        <img class="img-responsive " src="vector-programmer-coding-software-development-concept-developer-engineer-coding-with-laptop-sit_939213-259.avif" style="width: 50%;display: inline;" alt="image">
+        </div>
+        <div class="col-sm-4">
+            <p>Projects-> Portfolio websites built with React and Bootstrap, fully responsive
+               Task Tracker App->A simple productivity app using Typescript and React hooks
+               ...Landing Page Redesign-Revamped UI for client using Bootstrap grid 
+            </p>
+            <img class="img-responsive "  src="software-developers-working-script-coding-engineer-character-programming-php-python-javascript-other-languages_90220-243.avif" style="width: 70%;display: inline;" alt="image">
+        </div>
+        <div class="col-sm-4">
+            <p>FOundational Computer Science Skills(DSA Focus),,Data Structures:Arrays ,Linked Lists,Stacks,Queries,Trees,Hash Tables
+                Algorithms:sorting,searching,Recursion,Graph Algorithms Dynamic Programming
+            </p>
+            <img class="img-responsive "  src="diverse-programmers-discussing-about-html-code-compiling-discovers-errors-standing-front-multiple-screens-startup-office-software-developers-working-server-interface-development_482257-64363.avif" style="width: 75%;display: inline;">
+        </div>
+   </div>
+</div>
+<footer class="container-fluid bg-4 text-center">
+    <h3>Where To Find Me</h3>
+    <p>GitHub:[github.com/EzraOgechi]</p>
+    <p>Linkedin:[Linkedin.com/in/my profile name]</p>
+    <p>Email:[ezraogechi697@gmail.com]</p>
+
+    
+</footer>
+
+
+
+
+<script src="me.js"></script>    
+</body>
+</html>
